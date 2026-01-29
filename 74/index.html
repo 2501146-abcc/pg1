@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>体重管理アプリ</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script src="js/script.js" type="text/javascript" charset="utf-8" defer></script>
+    </head>
+        <body>
+            <h2>体重管理アプリ</h2>
+            <div class="input-area">
+                <label>今日の体重：</label>
+                <input type="number" id="weightInput" step="0.1"> kg
+                <button id ="savebtn" onclick="saveWeight()">保存</button>
+            </div>
+
+            <h3>記録一覧</h3>
+            <ul id="weightList"></ul>
+        </body>
+</html>
+
